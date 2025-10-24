@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitcoin Details</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Bitcoin Details</h1>
+    </header>
+    <main>
+        <!-- Your content will go here -->
+        <div class="card" style="width: 18rem;">
+            <div class="card-body">
+                <% if(locals.content){ %>
+                <h5 class="card-title"><%= content.name %></h5>
+
+                <ul type="none">
+                    <li>Rank.  : <%= content.rank %></li>
+                    <li>Type   : <%= content.type %></li>
+                    <li>Symbol : <%= content.symbol %></li>
+                    <li>ID     : <%= content.id %></li> 
+                </ul>
+
+                <a href="/" class="btn btn-primary">New Bitcoin</a>
+                <% } %>
+                <% if(locals.error){ %>
+                    <p class="card-text"><%= error %></p>
+                <% } %>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2024 Bitcoin Details. All rights reserved.</p>
+    </footer>
+    
+</body>
+
+</html>
